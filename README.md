@@ -1,73 +1,48 @@
-# React + TypeScript + Vite
+# Калькулятор для подсчёта количества пицц
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Меня зовут Пантелеев Дмитрий, я Frontend-разработчик. За годы работы я пережил десятки корпоративов, дней рождений и неформальных встреч. И знаете, что неизменно вызывало самые жаркие споры и самое горькое разочарование? Не музыка, не дресс-код, а банальный, но невыносимо сложный вопрос:
 
-Currently, two official plugins are available:
+> «А сколько пицц нам заказать?!»
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Этот, казалось бы, простой вопрос скрывает за собой настоящую пропасть сомнений и проблем.
 
-## React Compiler
+### Вспомните эти знакомые муки:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Вечный спор между «жадностью» и «экономией».** Закажешь много — половин пиццы уедет в мусорное ведро, а бюджет будет безжалостно уничтожен. Закажешь мало — гости смотрят на вас голодными волчатами, а вы чувствуете себя самым скупым хозяином в истории.
+- **Стыд и неловкость.** Момент, когда пицца заканчивается, а руки с протянутыми тарелками еще есть — это маленькое социальное фиаско, которое запомнится надолго.
 
-## Expanding the ESLint configuration
+**Хватит это терпеть! Пора положить конец этим гастрономическим русским рулеткам.**
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Я представляю вам решение, которое переведет процесс заказа из искусства в точную науку —
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Данный калькулятор подойдёт для рассчёта количества пицц для вашей вечеринки.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### «PizzaQuant» (над названием нужно поработать): Калькулятор подсчёта количества пицц.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Это не просто цифра на экране. Это интеллектуальный инструмент, который берет на себя всю головную боль, связанную с планированием.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+**Как это работает?**
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Вы просто вводите ключевые параметры вашего события:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- Количество гостей.
+- Размер пиццы.
+- Продолжительность мероприятия (короткий ланч или марафонский просмотр сериала?).
+- «Аппетитность» компании (скромные едоки или команда голодных атлетов?).
+
+### А «PizzaQuant» выдает вам:
+
+✅ **Точное рекомендованное количество пицц** в штуках, с учетом всех нюансов.
+✅ **Уверенность и спокойствие.** Вы больше никогда не будете краснеть перед гостями или бухгалтерией.
+
+**Что вы получаете, используя «PizzaQuant»:**
+
+- **Экономию денег:** Никаких лишних пицц, вы платите только за то, что будет съедено.
+
+- **Экономию времени и нервов:** 2 минуты на ввод данных вместо 2 часов мучительных раздумий.
+
+- **Идеальный эвент:** Сытые и довольные гости, которые запомнят вашу организаторскую гениальность.
+
+- **Неоспоримый аргумент:** Больше никаких споров — есть точные данные!
+
+**Хватит гадать на пиццевой корочке. Переходите на точный расчет**
