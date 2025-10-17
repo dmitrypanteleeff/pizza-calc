@@ -1,6 +1,6 @@
 import React from 'react';
 import { Select, Typography } from 'antd';
-import { SIZE_PIZZA_CONFIG } from '../../shared/configs/size-pizza.config';
+import { SIZE_PIZZA_CONFIG } from '../shared/configs/size-pizza.config';
 
 const SelectSizePizza: React.FC<{
   handleSizePizzaChange: (value: { value: string; label: string }) => void;

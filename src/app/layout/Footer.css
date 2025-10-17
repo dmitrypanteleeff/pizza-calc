@@ -1,0 +1,10 @@
+footer {
+  background: #26627a;
+  background: linear-gradient(
+    90deg,
+    rgba(38, 98, 122, 1) 0%,
+    rgba(87, 199, 133, 1) 70%,
+    rgba(132, 250, 100, 1) 100%
+  );
+  margin-top: auto;
+}

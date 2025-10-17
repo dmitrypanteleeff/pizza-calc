@@ -1,6 +1,6 @@
 import React from 'react';
 import { Select, Typography } from 'antd';
-import { COUNT_HOURS_CONFIG } from '../../shared/configs';
+import { COUNT_HOURS_CONFIG } from '../shared/configs';
 
 const SelectCountHours: React.FC<{
   handleCountHoursChange: (value: { value: string; label: string }) => void;

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Select, Typography } from 'antd';
-import { HUNGRY_INDICATOR_CONFIG } from '../../shared/configs/hungry-indicator.config';
+import { HUNGRY_INDICATOR_CONFIG } from '../shared/configs/hungry-indicator.config';
 
 const SelectSizeHungry: React.FC<{
   handleHungryChange: (value: { value: string; label: string }) => void;

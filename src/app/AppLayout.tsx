@@ -1,17 +1,29 @@
 import { Flex } from 'antd';
-import Footer from './components/layout/Footer';
-import Header from './components/layout/Header';
+import Footer from './layout/Footer';
+import Header from './layout/Header';
 import './AppLayout.css';
-import AppContent from './components/layout/AppContent';
+import CalcPage from './pages/CalcPage';
+import { BrowserRouter, Route, Routes } from 'react-router';
+import NotFoundPage from './pages/NotFoundPage';
 
 function AppLayout() {
   return (
     <>
-      <Flex gap="middle" vertical className="app-layout">
-        <Header />
-        <AppContent />
-        <Footer />
-      </Flex>
+      <BrowserRouter basename="/">
+        <Flex gap="middle" vertical className="app-layout">
+          <Header />
+          <Routes>
+            <Route path="/" element={<CalcPage />} />
+            {/* <Route path='/about' element={<About />} />
+            <Route path='/contacts' element={<Contact />} />
+            <Route path='/category/:name' element={<Category />} />
+            <Route path='/meal/:id' element={<Dish />} /> */}
+            <Route path="*" element={<NotFoundPage />} />
+          </Routes>
+
+          <Footer />
+        </Flex>
+      </BrowserRouter>
     </>
   );
 }

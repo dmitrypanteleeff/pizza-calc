@@ -3,7 +3,7 @@ function Header() {
   return (
     <header>
       <div className="container">
-        <div>Logo</div>
+        <div className="py-3 text-light">Logo</div>
       </div>
     </header>
   );

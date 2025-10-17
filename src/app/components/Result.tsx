@@ -1,5 +1,5 @@
 import { Typography } from 'antd';
-import { getCountPizza, printCountPizza } from '../../shared/utils';
+import { getCountPizza, printCountPizza } from '../shared/utils';
 
 const Result: React.FC<{
   countPeople: number;

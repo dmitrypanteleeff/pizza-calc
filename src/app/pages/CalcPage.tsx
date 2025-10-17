@@ -1,16 +1,16 @@
 import { useState } from 'react';
 import { Flex, Row, Col, type InputNumberProps } from 'antd';
-import SliderCountPeople from './SliderCountPeople';
-import SelectCountHours from './SelectCountHours';
-import SelectSizePizza from './SelectSizePizza';
-import SelectSizeHungry from './SelectHungry';
-import { HUNGRY_INDICATOR_CONFIG } from '../../shared/configs/hungry-indicator.config';
-import { SIZE_PIZZA_CONFIG } from '../../shared/configs/size-pizza.config';
-import { COUNT_HOURS_CONFIG } from '../../shared/configs';
-import Result from './Result';
-import { transformTimeToNumber } from '../../shared/utils/transform-time-to-number.function';
+import SliderCountPeople from '../components/SliderCountPeople';
+import SelectCountHours from '../components/SelectCountHours';
+import SelectSizePizza from '../components/SelectSizePizza';
+import SelectSizeHungry from '../components/SelectHungry';
+import { HUNGRY_INDICATOR_CONFIG } from '../shared/configs/hungry-indicator.config';
+import { SIZE_PIZZA_CONFIG } from '../shared/configs/size-pizza.config';
+import { COUNT_HOURS_CONFIG } from '../shared/configs';
+import Result from '../components/Result';
+import { transformTimeToNumber } from '../shared/utils/transform-time-to-number.function';
 
-function AppContent() {
+function CalcPage() {
   const hungryList = HUNGRY_INDICATOR_CONFIG;
   const sizePizzaList = SIZE_PIZZA_CONFIG;
   const hoursList = COUNT_HOURS_CONFIG;
@@ -119,4 +119,4 @@ function AppContent() {
   );
 }
 
-export default AppContent;
+export default CalcPage;
