@@ -6,7 +6,7 @@ function ChoosePage() {
   return (
     <div className="container">
       <h2>Страница выбора пиццы</h2>
-      <div className="order__content">
+      <div className="choose__content">
         <Card />
         <Card />
         <Card />
