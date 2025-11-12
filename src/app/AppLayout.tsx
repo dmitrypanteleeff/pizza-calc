@@ -5,7 +5,7 @@ import './AppLayout.scss';
 import CalcPage from './pages/CalcPage';
 import { BrowserRouter, Route, Routes } from 'react-router';
 import NotFoundPage from './pages/NotFoundPage';
-import OrderPage from './pages/OrderPage';
+import ChoosePage from './pages/ChoosePage';
 
 function AppLayout() {
   return (
@@ -16,7 +16,7 @@ function AppLayout() {
           <main>
             <Routes>
               <Route path="/" element={<CalcPage />} />
-              <Route path="/order" element={<OrderPage />} />
+              <Route path="/choose" element={<ChoosePage />} />
               {/* <Route path='/about' element={<About />} />
             <Route path='/contacts' element={<Contact />} />
             <Route path='/category/:name' element={<Category />} />
