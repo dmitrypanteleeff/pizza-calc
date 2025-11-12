@@ -45,77 +45,73 @@ function CalcPage() {
   };
 
   return (
-    <main>
-      <div className="container">
-        <Flex justify="center" align="center" vertical>
-          <Row
-            style={{
-              width: '100%',
-              maxWidth: '37.5rem',
-              marginBottom: '1.25rem',
-            }}
-          >
-            <Col span={24}>
-              <SliderCountPeople
-                handleCountPeopleChange={handleCountPeopleChange}
-                countPeople={countPeople}
-              />
-            </Col>
-          </Row>
-          <Row
-            style={{
-              width: '100%',
-              maxWidth: '37.5rem',
-              marginBottom: '1.25rem',
-            }}
-          >
-            <Col span={24}>
-              <SelectCountHours
-                handleCountHoursChange={handleCountHoursChange}
-              />
-            </Col>
-          </Row>
-          <Row
-            style={{
-              width: '100%',
-              maxWidth: '37.5rem',
-              marginBottom: '1.25rem',
-            }}
-          >
-            <Col span={24}>
-              <SelectSizePizza handleSizePizzaChange={handleSizePizzaChange} />
-            </Col>
-          </Row>
-          <Row
-            style={{
-              width: '100%',
-              maxWidth: '37.5rem',
-              marginBottom: '1.25rem',
-            }}
-          >
-            <Col span={24}>
-              <SelectSizeHungry handleHungryChange={handleHungryChange} />
-            </Col>
-          </Row>
-          <Row
-            style={{
-              width: '100%',
-              maxWidth: '37.5rem',
-              marginBottom: '1.25rem',
-            }}
-          >
-            <Col span={24}>
-              <Result
-                countPeople={countPeople}
-                hungry={hungry}
-                sizePizza={sizePizza}
-                hours={transformTimeToNumber(hours)}
-              />
-            </Col>
-          </Row>
-        </Flex>
-      </div>
-    </main>
+    <div className="container">
+      <Flex justify="center" align="center" vertical>
+        <Row
+          style={{
+            width: '100%',
+            maxWidth: '37.5rem',
+            marginBottom: '1.25rem',
+          }}
+        >
+          <Col span={24}>
+            <SliderCountPeople
+              handleCountPeopleChange={handleCountPeopleChange}
+              countPeople={countPeople}
+            />
+          </Col>
+        </Row>
+        <Row
+          style={{
+            width: '100%',
+            maxWidth: '37.5rem',
+            marginBottom: '1.25rem',
+          }}
+        >
+          <Col span={24}>
+            <SelectCountHours handleCountHoursChange={handleCountHoursChange} />
+          </Col>
+        </Row>
+        <Row
+          style={{
+            width: '100%',
+            maxWidth: '37.5rem',
+            marginBottom: '1.25rem',
+          }}
+        >
+          <Col span={24}>
+            <SelectSizePizza handleSizePizzaChange={handleSizePizzaChange} />
+          </Col>
+        </Row>
+        <Row
+          style={{
+            width: '100%',
+            maxWidth: '37.5rem',
+            marginBottom: '1.25rem',
+          }}
+        >
+          <Col span={24}>
+            <SelectSizeHungry handleHungryChange={handleHungryChange} />
+          </Col>
+        </Row>
+        <Row
+          style={{
+            width: '100%',
+            maxWidth: '37.5rem',
+            marginBottom: '1.25rem',
+          }}
+        >
+          <Col span={24}>
+            <Result
+              countPeople={countPeople}
+              hungry={hungry}
+              sizePizza={sizePizza}
+              hours={transformTimeToNumber(hours)}
+            />
+          </Col>
+        </Row>
+      </Flex>
+    </div>
   );
 }
 

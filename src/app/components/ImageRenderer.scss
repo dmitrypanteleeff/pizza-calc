@@ -1,0 +1,41 @@
+$delayTime: 500ms;
+$transitionTime: 500ms;
+
+.image {
+  opacity: 0;
+
+  &-container {
+    background-color: #ccc;
+    position: relative;
+    height: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: inherit;
+    transition: background-color $transitionTime ease-in-out;
+
+    &.isLoaded {
+      background-color: transparent;
+    }
+  }
+
+  &.thumb {
+    opacity: 1;
+    filter: blur(0.75rem);
+    transition: opacity $transitionTime ease-in-out $delayTime;
+    position: absolute;
+    &.isLoaded {
+      opacity: 0;
+    }
+  }
+
+  &.isLoaded {
+    transition: opacity $transitionTime ease-in-out $delayTime;
+    opacity: 1;
+  }
+
+  &__full {
+    object-fit: cover;
+    object-position: center center;
+  }
+}

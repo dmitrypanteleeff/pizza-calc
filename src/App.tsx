@@ -1,7 +1,17 @@
 import AppLayout from './app/AppLayout';
+import { ConfigProvider } from 'antd';
+import './App.scss';
 
-function App() {
-  return <AppLayout />;
-}
+const App: React.FC = () => (
+  <ConfigProvider
+    theme={{
+      token: {
+        fontFamily: 'Montserrat',
+      },
+    }}
+  >
+    <AppLayout />
+  </ConfigProvider>
+);
 
 export default App;

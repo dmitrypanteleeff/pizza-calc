@@ -1,0 +1,53 @@
+@import 'bootstrap';
+@import 'bootstrap/scss/mixins';
+
+.card {
+  &__item {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    position: relative;
+    box-sizing: border-box;
+    $border: 0.125rem;
+    background: #fff;
+    background-clip: padding-box; /* !important */
+    border: solid $border transparent; /* !important */
+    border-radius: 2rem;
+
+    @include media-breakpoint-up(sm) {
+      // max-width: 25.625rem;
+    }
+
+    &:before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      z-index: -1;
+      margin: -$border; /* !important */
+      border-radius: inherit; /* !important */
+      background: linear-gradient(
+        90deg,
+        rgba(38, 98, 122, 1) 0%,
+        rgba(87, 199, 133, 1) 70%,
+        rgba(132, 250, 100, 1) 100%
+      );
+    }
+  }
+
+  &__content {
+    width: 100%;
+  }
+
+  &__image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    border-radius: 0 0 2rem 2rem;
+    overflow: hidden;
+    height: 200px;
+  }
+}
